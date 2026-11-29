@@ -36,31 +36,37 @@ Thesis: *AI-Driven Automation in Digital Advertising Operations*
 ## Selected projects
 
 <p>
+<a href="https://github.com/harshpatil01/campaign-pacing-monitor"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-campaign-pacing-dark.svg">
+  <img src="assets/card-campaign-pacing-light.svg" alt="Campaign Pacing Monitor: daily pacing and under-delivery checks for ad campaigns, with a live dashboard (Personal project, synthetic data)" width="49%">
+</picture></a>
 <a href="https://github.com/harshpatil01/Inventory-Optimization-LP"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-inventory-lp-dark.svg">
   <img src="assets/card-inventory-lp-light.svg" alt="Optimal Inventory Control: linear programming model for inventory decisions (M.Sc. coursework, SRH)" width="49%">
 </picture></a>
+</p>
+<p>
 <a href="https://github.com/harshpatil01/Customer_Personality_Analysis"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-customer-personality-dark.svg">
   <img src="assets/card-customer-personality-light.svg" alt="Customer Personality Analysis: customer segmentation with clustering (Internship, Ai Variant)" width="49%">
 </picture></a>
-</p>
-<p>
 <a href="https://github.com/harshpatil01/Sentiment-Analysis-Project"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-sentiment-dark.svg">
   <img src="assets/card-sentiment-light.svg" alt="Sentiment Analysis of Customer Reviews: NLP on 568k Amazon reviews (Internship, Ai Variant)" width="49%">
 </picture></a>
+</p>
+<p>
 <a href="https://github.com/harshpatil01/Insurance_Premium_Analysis"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-insurance-dark.svg">
   <img src="assets/card-insurance-light.svg" alt="Insurance Premium Analysis: regression models to predict medical costs (Internship, Ai Variant)" width="49%">
 </picture></a>
-</p>
-<p>
 <a href="https://github.com/harshpatil01/Smart-ATS"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-smart-ats-dark.svg">
   <img src="assets/card-smart-ats-light.svg" alt="Smart ATS: resume vs. job description checker using an LLM (Personal project)" width="49%">
 </picture></a>
 </p>
+
+Try the Campaign Pacing Monitor: [live dashboard](https://campaign-pacing-monitor.lovable.app) · [Streamlit version](https://campaign-pacing-monitor.streamlit.app)
 
 Earlier work: C and embedded systems training projects ([Emertxe-Assignments](https://github.com/harshpatil01/Emertxe-Assignments)) and ExcelR data science coursework ([ExcelR assignments](https://github.com/harshpatil01/Excel-R-Machine-Learning-and-Artificial-Intelligence)).
 

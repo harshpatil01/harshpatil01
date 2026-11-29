@@ -21,6 +21,10 @@ PROFILE = {
 }
 
 PROJECTS = [
+    {"slug": "campaign-pacing", "area": "AD OPERATIONS",
+     "title": "Campaign Pacing Monitor",
+     "desc": "Daily pacing and under-delivery checks for ad campaigns, with a live dashboard",
+     "context": "Personal project, synthetic data"},
     {"slug": "inventory-lp", "area": "SUPPLY CHAIN",
      "title": "Optimal Inventory Control",
      "desc": "Linear programming model for inventory decisions",
