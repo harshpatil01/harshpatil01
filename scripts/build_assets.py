@@ -25,6 +25,14 @@ PROJECTS = [
      "title": "Campaign Pacing Monitor",
      "desc": "Daily pacing and under-delivery checks for ad campaigns, with a live dashboard",
      "context": "Personal project, synthetic data"},
+    {"slug": "campaign-wrap", "area": "AD OPERATIONS",
+     "title": "Campaign Wrap Report",
+     "desc": "End-of-campaign wrap reports with a cross-platform discrepancy check (Python, DuckDB SQL)",
+     "context": "Personal project, synthetic data"},
+    {"slug": "smart-ats", "area": "APPLIED AI",
+     "title": "Smart ATS",
+     "desc": "Resume vs. job description checker: tested Python scoring engine and a live web app",
+     "context": "Personal project"},
     {"slug": "inventory-lp", "area": "SUPPLY CHAIN",
      "title": "Optimal Inventory Control",
      "desc": "Linear programming model for inventory decisions",
@@ -37,15 +45,8 @@ PROJECTS = [
      "title": "Sentiment Analysis of Customer Reviews",
      "desc": "NLP on 568k Amazon reviews, six models compared; Streamlit app",
      "context": "Internship, Ai Variant"},
-    {"slug": "insurance", "area": "REGRESSION",
-     "title": "Insurance Premium Analysis",
-     "desc": "Regression models to predict medical costs; interactive dashboard",
-     "context": "Internship, Ai Variant"},
-    {"slug": "smart-ats", "area": "LLM APPLICATION",
-     "title": "Smart ATS",
-     "desc": "Resume vs. job description checker using an LLM (OpenAI API, Streamlit)",
-     "context": "Personal project"},
 ]
+
 
 # Navy, one muted brass accent, neutral greys.
 NAVY = "#1B2A41"

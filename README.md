@@ -35,10 +35,22 @@ Thesis: *AI-Driven Automation in Digital Advertising Operations*
 
 ## Selected projects
 
+The first two cover the ad operations side: monitoring campaign delivery while it runs, and closing it out with a wrap report once it ends. Both are personal projects built on synthetic data.
+
 <p>
 <a href="https://github.com/harshpatil01/campaign-pacing-monitor"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-campaign-pacing-dark.svg">
   <img src="assets/card-campaign-pacing-light.svg" alt="Campaign Pacing Monitor: daily pacing and under-delivery checks for ad campaigns, with a live dashboard (Personal project, synthetic data)" width="49%">
+</picture></a>
+<a href="https://github.com/harshpatil01/campaign-wrap-report"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-campaign-wrap-dark.svg">
+  <img src="assets/card-campaign-wrap-light.svg" alt="Campaign Wrap Report: end-of-campaign wrap reports with a cross-platform discrepancy check in Python and DuckDB SQL (Personal project, synthetic data)" width="49%">
+</picture></a>
+</p>
+<p>
+<a href="https://github.com/harshpatil01/Smart-ATS"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-smart-ats-dark.svg">
+  <img src="assets/card-smart-ats-light.svg" alt="Smart ATS: resume vs. job description checker with a tested Python scoring engine and a live web app (Personal project)" width="49%">
 </picture></a>
 <a href="https://github.com/harshpatil01/Inventory-Optimization-LP"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-inventory-lp-dark.svg">
@@ -55,18 +67,10 @@ Thesis: *AI-Driven Automation in Digital Advertising Operations*
   <img src="assets/card-sentiment-light.svg" alt="Sentiment Analysis of Customer Reviews: NLP on 568k Amazon reviews (Internship, Ai Variant)" width="49%">
 </picture></a>
 </p>
-<p>
-<a href="https://github.com/harshpatil01/Insurance_Premium_Analysis"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-insurance-dark.svg">
-  <img src="assets/card-insurance-light.svg" alt="Insurance Premium Analysis: regression models to predict medical costs (Internship, Ai Variant)" width="49%">
-</picture></a>
-<a href="https://github.com/harshpatil01/Smart-ATS"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-smart-ats-dark.svg">
-  <img src="assets/card-smart-ats-light.svg" alt="Smart ATS: resume vs. job description checker using an LLM (Personal project)" width="49%">
-</picture></a>
-</p>
 
-Try the Campaign Pacing Monitor: [live dashboard](https://campaign-pacing-monitor.lovable.app) · [Streamlit version](https://campaign-pacing-monitor.streamlit.app)
+Try them live: [Pacing dashboard](https://campaign-pacing-monitor.lovable.app) · [Wrap report dashboard](https://campaign-wrap-report.lovable.app) · [Smart ATS checker](https://smart-ats-checker.lovable.app)
+
+More internship work: [Insurance Premium Analysis](https://github.com/harshpatil01/Insurance_Premium_Analysis), regression models to predict medical costs (Ai Variant).
 
 Earlier work: C and embedded systems training projects ([Emertxe-Assignments](https://github.com/harshpatil01/Emertxe-Assignments)) and ExcelR data science coursework ([ExcelR assignments](https://github.com/harshpatil01/Excel-R-Machine-Learning-and-Artificial-Intelligence)).
 
