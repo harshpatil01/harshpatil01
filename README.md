@@ -44,15 +44,15 @@ The first two cover the ad operations side: monitoring campaign delivery while i
 </picture></a>
 <a href="https://github.com/harshpatil01/campaign-wrap-report"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-campaign-wrap-dark.svg">
-  <img src="assets/card-campaign-wrap-light.svg" alt="Campaign Wrap Report: end-of-campaign wrap reports with a cross-platform discrepancy check in Python and DuckDB SQL (Personal project, synthetic data)" width="49%">
+  <img src="assets/card-campaign-wrap-light.svg" alt="Campaign Wrap Report &amp; Discrepancy Check: end-of-campaign wrap reports with a cross-platform discrepancy check in Python and DuckDB SQL (Personal project, synthetic data)" width="49%">
 </picture></a>
 </p>
 <p>
 <a href="https://github.com/harshpatil01/Smart-ATS"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-smart-ats-dark.svg">
-  <img src="assets/card-smart-ats-light.svg" alt="Smart ATS: resume vs. job description checker with a tested Python scoring engine and a live web app (Personal project)" width="49%">
+  <img src="assets/card-smart-ats-light.svg" alt="Smart ATS: Resume Keyword Matcher, a resume vs. job description checker with a tested Python scoring engine and a live web app (Personal project)" width="49%">
 </picture></a>
-<a href="https://github.com/harshpatil01/Inventory-Optimization-LP"><picture>
+<a href="https://github.com/harshpatil01/optimal-inventory-control-notebook"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-inventory-lp-dark.svg">
   <img src="assets/card-inventory-lp-light.svg" alt="Optimal Inventory Control: linear programming model for inventory decisions (M.Sc. coursework, SRH)" width="49%">
 </picture></a>
@@ -68,7 +68,7 @@ The first two cover the ad operations side: monitoring campaign delivery while i
 </picture></a>
 </p>
 
-Try them live: [Pacing dashboard](https://campaign-pacing-monitor.lovable.app) · [Wrap report dashboard](https://campaign-wrap-report.lovable.app) · [Smart ATS checker](https://smart-ats-checker.lovable.app) · [Inventory LP studio](https://optimal-inventory-control-studio.lovable.app)
+Try them live: [Campaign Pacing Monitor](https://campaign-pacing-monitor.lovable.app) · [Campaign Wrap Report & Discrepancy Check](https://campaign-wrap-report.lovable.app) · [Smart ATS: Resume Keyword Matcher](https://smart-ats-resume-keyword-matcher.lovable.app) · [Optimal Inventory Control](https://optimal-inventory-control.lovable.app)
 
 ## M.Sc. coursework, rebuilt as interactive demos
 
@@ -76,13 +76,13 @@ Projects from my M.Sc. Supply Chain Management at SRH Hamburg, rebuilt in 2026 a
 
 | Project | What you can try | Demo | Code |
 |---|---|---|---|
-| Pharma Distribution Planning | Assign market demand to warehouses, compare routes, fleet cost and safety stock across scenarios | [Live](https://hub-and-harbor-scenarios.lovable.app) | [Repo](https://github.com/harshpatil01/pharma-distribution-planner) |
-| Optimal Inventory Control | 12-month replenishment plan solved as a linear program, with cost and capacity sensitivity | [Live](https://optimal-inventory-control-studio.lovable.app) | [Repo](https://github.com/harshpatil01/optimal-inventory-control-studio) |
-| Strategic Sourcing & Production | Weighted supplier scorecard, production plan against capacity, bottleneck fixes | [Live](https://threadline-flow-planner.lovable.app) | [Repo](https://github.com/harshpatil01/threadline-flow-planner) |
-| Delivery Performance Analytics | Correlation, regression and a VIF multicollinearity check with a refit | [Live](https://delivery-pattern-explorer.lovable.app) | [Repo](https://github.com/harshpatil01/delivery-pattern-explorer) |
-| TOP Company Process Improvement | As-is vs. redesigned BPMN models, with issues mapped to process lanes | [Live](https://top-company-process-improvement.lovable.app) | [Repo](https://github.com/harshpatil01/top-company-process-improvement) |
-| Supply Chain Strategy Fit | Push, pull and hybrid postponement compared as demand, variety and lead times change | [Live](https://supply-chain-strategy-fit-explorer.lovable.app) | [Repo](https://github.com/harshpatil01/supply-chain-strategy-fit-explorer) |
-| Sustainable Packaging Decisions | Multi-criteria scoring of packaging options with a phased rollout | [Live](https://sustainable-packaging-explorer.lovable.app) | [Repo](https://github.com/harshpatil01/sustainable-packaging-explorer) |
+| Pharma Distribution Planning | Assign market demand to warehouses, compare routes, fleet cost and safety stock across scenarios | [Live](https://pharma-distribution-planning.lovable.app) | [Repo](https://github.com/harshpatil01/pharma-distribution-planning) |
+| Optimal Inventory Control | 12-month replenishment plan solved as a linear program, with cost and capacity sensitivity | [Live](https://optimal-inventory-control.lovable.app) | [Repo](https://github.com/harshpatil01/optimal-inventory-control) · [Notebook](https://github.com/harshpatil01/optimal-inventory-control-notebook) |
+| BungleWear Sustainable Supply Chain Design | Supplier scoring for a solar-modular T-shirt, production plan against capacity, bottleneck fixes | [Live](https://bunglewear-supply-chain-design.lovable.app) | [Repo](https://github.com/harshpatil01/bunglewear-supply-chain-design) |
+| Business Intelligence & Supply Chain Performance Analytics | Correlation, regression and a VIF multicollinearity check with a refit | [Live](https://supply-chain-performance-analytics.lovable.app) | [Repo](https://github.com/harshpatil01/supply-chain-performance-analytics) |
+| TOP Company Process Analysis & Improvement | As-is vs. redesigned BPMN models, with issues mapped to process lanes | [Live](https://top-company-process-improvement.lovable.app) | [Repo](https://github.com/harshpatil01/top-company-process-improvement) |
+| Supply Chain Strategy Fit: TCL Multimedia Case | Push, pull and hybrid postponement compared as demand, variety and lead times change | [Live](https://supply-chain-strategy-fit.lovable.app) | [Repo](https://github.com/harshpatil01/supply-chain-strategy-fit) |
+| Sustainable Packaging Decisions: Zingerman's Delicatessen Case | Multi-criteria scoring of packaging options with a phased rollout | [Live](https://sustainable-packaging-decisions.lovable.app) | [Repo](https://github.com/harshpatil01/sustainable-packaging-decisions) |
 
 More internship work: [Insurance Premium Analysis](https://github.com/harshpatil01/Insurance_Premium_Analysis), regression models to predict medical costs (Ai Variant).
 
