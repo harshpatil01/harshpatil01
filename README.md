@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/harshpatil05/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark.svg"><img src="assets/icon-linkedin-light.svg" height="14" alt=""></picture>&nbsp;LinkedIn</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:harshpatil05@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-email-dark.svg"><img src="assets/icon-email-light.svg" height="14" alt=""></picture>&nbsp;Email</a>
+  <a href="mailto:harshp9852@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-email-dark.svg"><img src="assets/icon-email-light.svg" height="14" alt=""></picture>&nbsp;Email</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-location-dark.svg"><img src="assets/icon-location-light.svg" height="14" alt=""></picture>&nbsp;Hamburg, Germany
 </p>
@@ -20,10 +20,10 @@ I work at the intersection of business operations, data and automation, in two a
 **Working Student, Digital Demand Operations** · RTL AdAlliance, Hamburg · Mar 2025 – Apr 2026<br>
 Built Power Platform automations for campaign operations.
 
-**Data Science Intern** · Ai Variant · Jul 2024 – Jan 2025<br>
+**Project-Based Data Science Internship** · Ai Variant (via ExcelR), remote · Jul 2024 – Jan 2025<br>
 Machine learning and analytics projects with Python and Streamlit.
 
-**Web Solutions Specialist** · Newfold Digital · Jun 2020 – Sep 2020<br>
+**Web Solutions Specialist** · Endurance International Group (now Newfold Digital) · Jun 2020 – Sep 2020<br>
 Technical support for web solutions customers.
 
 ## Education
@@ -68,7 +68,21 @@ The first two cover the ad operations side: monitoring campaign delivery while i
 </picture></a>
 </p>
 
-Try them live: [Pacing dashboard](https://campaign-pacing-monitor.lovable.app) · [Wrap report dashboard](https://campaign-wrap-report.lovable.app) · [Smart ATS checker](https://smart-ats-checker.lovable.app)
+Try them live: [Pacing dashboard](https://campaign-pacing-monitor.lovable.app) · [Wrap report dashboard](https://campaign-wrap-report.lovable.app) · [Smart ATS checker](https://smart-ats-checker.lovable.app) · [Inventory LP studio](https://optimal-inventory-control-studio.lovable.app)
+
+## M.Sc. coursework, rebuilt as interactive demos
+
+Projects from my M.Sc. Supply Chain Management at SRH Hamburg, rebuilt in 2026 as interactive demos on synthetic data (built with Lovable and AI assistance).
+
+| Project | What you can try | Demo | Code |
+|---|---|---|---|
+| Pharma Distribution Planning | Assign market demand to warehouses, compare routes, fleet cost and safety stock across scenarios | [Live](https://hub-and-harbor-scenarios.lovable.app) | [Repo](https://github.com/harshpatil01/pharma-distribution-planner) |
+| Optimal Inventory Control | 12-month replenishment plan solved as a linear program, with cost and capacity sensitivity | [Live](https://optimal-inventory-control-studio.lovable.app) | [Repo](https://github.com/harshpatil01/optimal-inventory-control-studio) |
+| Strategic Sourcing & Production | Weighted supplier scorecard, production plan against capacity, bottleneck fixes | [Live](https://threadline-flow-planner.lovable.app) | [Repo](https://github.com/harshpatil01/threadline-flow-planner) |
+| Delivery Performance Analytics | Correlation, regression and a VIF multicollinearity check with a refit | [Live](https://delivery-pattern-explorer.lovable.app) | [Repo](https://github.com/harshpatil01/delivery-pattern-explorer) |
+| TOP Company Process Improvement | As-is vs. redesigned BPMN models, with issues mapped to process lanes | [Live](https://top-company-process-improvement.lovable.app) | [Repo](https://github.com/harshpatil01/top-company-process-improvement) |
+| Supply Chain Strategy Fit | Push, pull and hybrid postponement compared as demand, variety and lead times change | [Live](https://supply-chain-strategy-fit-explorer.lovable.app) | [Repo](https://github.com/harshpatil01/supply-chain-strategy-fit-explorer) |
+| Sustainable Packaging Decisions | Multi-criteria scoring of packaging options with a phased rollout | [Live](https://sustainable-packaging-explorer.lovable.app) | [Repo](https://github.com/harshpatil01/sustainable-packaging-explorer) |
 
 More internship work: [Insurance Premium Analysis](https://github.com/harshpatil01/Insurance_Premium_Analysis), regression models to predict medical costs (Ai Variant).
 
