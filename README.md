@@ -1,4 +1,4 @@
-[![Harsh Patil · Hamburg, Germany · Digital operations, automation and supply chain analytics](docs/header.svg)](https://harshpatil01.github.io/harshpatil01/)
+[![Harsh Patil · Digital operations, automation and supply chain analytics](docs/header.svg)](https://harshpatil01.github.io/harshpatil01/)
 
 **[Explore the interactive portfolio ↗](https://harshpatil01.github.io/harshpatil01/)**　 ·　 [LinkedIn](https://www.linkedin.com/in/harshpatil05/)　 ·　 [More demos](#more-demos)
 
