@@ -1,6 +1,6 @@
 [![Harsh Patil · Digital operations, automation and supply chain analytics](docs/header.svg)](https://harshpatil01.github.io/harshpatil01/)
 
-**[Explore the interactive portfolio ↗](https://harshpatil01.github.io/harshpatil01/)**　 ·　 [LinkedIn](https://www.linkedin.com/in/harshpatil05/)　 ·　 [Try a live scenario](https://harshpatil01.github.io/harshpatil01/#simulate)
+**[Explore the interactive portfolio ↗](https://harshpatil01.github.io/harshpatil01/)**　 ·　 [LinkedIn](https://www.linkedin.com/in/harshpatil05/)　 ·　 [More demos](#more-demos)
 
 I build tools to help operations teams decide what needs attention next. At **RTL AdAlliance**, I supported campaign setup and delivery monitoring as a working student in Digital Demand Operations. I used Power Automate, Power Apps and SharePoint to simplify recurring tasks such as campaign naming and request routing.
 

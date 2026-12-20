@@ -14,7 +14,6 @@
     />
     <link rel="stylesheet" href="style.css" />
     <script defer src="filter.js"></script>
-    <script defer src="simulate.js"></script>
   </head>
   <body>
     <header>
@@ -34,63 +33,12 @@
           </p>
           <div class="actions">
             <a href="#projects">Explore projects ↓</a
-            ><a href="#simulate">Try a scenario ↓</a>
+            ><a href="https://www.linkedin.com/in/harshpatil05/">LinkedIn ↗</a>
           </div>
         </div>
       </section>
     </header>
     <main class="wrap">
-      <section id="simulate" hidden aria-labelledby="trytitle">
-        <div class="labhead">
-          <h2 id="trytitle">Try a scenario</h2>
-          <small>Simulated data · Live calculations</small>
-        </div>
-        <div class="lab">
-          <div class="controls">
-            <div class="modes" role="group" aria-label="Scenario">
-              <button id="campaign" aria-pressed="true">Ad campaign</button
-              ><button id="inventory" aria-pressed="false">Inventory</button>
-            </div>
-            <h3 id="question"></h3>
-            <p id="assumption"></p>
-            <label for="adjust"
-              ><span id="variable"></span><strong id="amount"></strong
-            ></label>
-            <input id="adjust" type="range" min="0" max="100" step="1" />
-            <div class="ends"><span id="min"></span><span id="max"></span></div>
-          </div>
-          <div class="result">
-            <div class="cap">
-              <i></i><span id="metric"></span
-              ><button id="reset">Reset ↺</button>
-            </div>
-            <div aria-live="polite" aria-atomic="true">
-              <div id="reading"></div>
-              <p id="action"></p>
-            </div>
-            <svg
-              id="plot"
-              viewBox="0 0 360 96"
-              role="img"
-              aria-label="Projected outcome compared with the target"
-            >
-              <path
-                d="M8 10H350 M8 46H350 M8 82H350"
-                stroke="#385064"
-                stroke-width="1"
-              />
-              <path id="area" fill="#87d7ca" opacity=".14" stroke="none" />
-              <path id="goal" stroke="#ffba88" stroke-dasharray="4 4" />
-              <path id="line" stroke="#87d7ca" stroke-width="3" />
-              <circle id="point" r="4" fill="#87d7ca" stroke="none" />
-            </svg>
-            <div class="legend">
-              <span>Projection</span><span id="threshold"></span
-              ><a id="open"></a>
-            </div>
-          </div>
-        </div>
-      </section>
       <section id="projects">
         <div class="title">
           <h2>Project explorer</h2>
