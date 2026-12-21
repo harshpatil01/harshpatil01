@@ -1,11 +1,19 @@
+/* Inter Latin variable, @fontsource-variable/inter 5.2.5. See fonts/OFL.txt. */
+@font-face {
+  font-family: Inter;
+  src: url("fonts/inter-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 :root{color-scheme:dark;--bg:#0d1016;--surface:#161c26;--ink:#f4f6fb;--muted:#abb6c8;--blue:#85aeff;--line:#2a3241;--glow:#183261;--bar:#141922dd}
 :root.light{color-scheme:light;--bg:#f9fafc;--surface:#fff;--ink:#101c31;--muted:#485a72;--blue:#204fbc;--line:#d3dce9;--glow:#d6e5ff;--bar:#ffffffdf}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Helvetica Neue",Arial,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Inter,system-ui,sans-serif}
 .wrap{width:min(1200px,89%);margin:auto}
 a,button,summary{color:inherit;text-decoration:none;cursor:pointer}
-button{background:transparent;border:1px solid var(--line);font:inherit;border-radius:50px;min-height:40px;min-width:40px}
+button{background:transparent;border:1px solid var(--line);font:inherit;font-weight:500;border-radius:50px;min-height:40px;min-width:40px}
 a:hover,summary:hover,button:hover,span{color:var(--blue)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 header{background:radial-gradient(ellipse 52% 64% at 79% 49%,var(--glow),transparent);padding-top:24px}
@@ -16,13 +24,14 @@ nav{border-bottom:1px solid var(--line);gap:30px;padding:0 0 16px;font-size:14px
 .hero,#about,.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%}
 .hero{grid-template-columns:48fr 47fr;align-items:center;padding:clamp(44px,5vw,80px) 0}
 .cap,small{font-size:14px;font-weight:500;color:var(--muted)}
-.cap{text-transform:uppercase;letter-spacing:.13em;font-weight:600;font-size:11px;color:var(--blue)}
+.cap,.credentials small{text-transform:uppercase;letter-spacing:.09em;font-weight:600;font-size:12px;color:var(--blue)}
 h1,h2,h3,p{margin:0}
-h1,h2,h3,.tag{line-height:1.08;letter-spacing:-.05em}
-h1{font-size:clamp(56px,7.3vw,102px);letter-spacing:-.06em;margin:0 0 18px}
+h1,h2,h3{font-weight:600;line-height:1.14;letter-spacing:-.04em}
+.tag{letter-spacing:-.035em}
+h1{font-size:clamp(56px,7.3vw,102px);letter-spacing:-.055em;margin:0 0 18px}
 .tag{color:inherit;font-weight:500;font-size:clamp(26px,2.7vw,38px);line-height:1.14;margin-bottom:22px}
 p{color:var(--muted);max-width:45ch}
-.actions{gap:26px;margin-top:30px;font-weight:500;font-size:15px}
+.actions{gap:26px;margin-top:30px;font-weight:500;font-size:14px}
 .actions a:first-child,.links a:first-child{background:var(--blue);color:var(--bg);padding:12px 20px;border-radius:8px;font-weight:600}
 .actions a:hover,.links a:hover{text-decoration:underline}
 img{display:block;width:100%;height:auto;border-radius:10px}
@@ -30,8 +39,7 @@ img{display:block;width:100%;height:auto;border-radius:10px}
 .intro{position:relative;z-index:1}
 .hero{position:relative}
 .credentials{display:grid;grid-template-columns:1.15fr 1.12fr .85fr;gap:24px;padding:26px 0;border-block:1px solid var(--line);font-size:14px;color:var(--muted)}
-.credentials strong{display:block;color:var(--ink);font-weight:550;font-size:clamp(17px,1.5vw,21px);line-height:1.3;letter-spacing:-.025em;margin:6px 0}
-.credentials small{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--blue);font-weight:600}
+.credentials strong{display:block;color:var(--ink);font-weight:600;font-size:clamp(17px,1.5vw,21px);line-height:1.3;letter-spacing:-.025em;margin:6px 0}
 .credentials div+div{border-left:1px solid var(--line);padding-left:clamp(16px,2.1vw,36px)}
 section:not(.hero),footer{padding:60px 0}
 h2{font-size:clamp(38px,4vw,58px);margin-top:12px}
@@ -52,7 +60,6 @@ article[data-featured="1"]{
 }
 article.reverse[data-featured="1"]{grid-template-columns:minmax(0,54fr) minmax(0,40fr)}
 .reverse .shot{grid-area:1/1}
-.copy .cap{font-size:12px;letter-spacing:.08em}
 .copy h3{font-size:clamp(29px,3.2vw,46px);margin:14px 0}
 .copy p{margin-bottom:12px}
 .copy .links{margin-top:24px}
@@ -64,7 +71,7 @@ img.crop{aspect-ratio:1184/682;object-fit:cover;object-position:top}
 h3{font-size:clamp(25px,2.3vw,32px);margin:10px 0;letter-spacing:-.04em}
 article p{margin-bottom:14px;max-width:55ch}
 article small{margin-top:auto}
-.links{gap:18px;font-size:15px;margin-top:16px;flex-wrap:wrap}
+.links{gap:16px;font-weight:500;font-size:14px;margin-top:16px;flex-wrap:wrap}
 .zoom{padding:0 12px;font-size:14px}
 dialog{color:var(--ink);background:var(--surface);width:min(95vw,1180px);max-width:96vw;padding:16px;border:1px solid var(--line);border-radius:18px}
 dialog::backdrop{background:#02060fce}
@@ -77,9 +84,9 @@ dialog button{font-size:22px}
 #open-demo{display:inline-block;color:var(--blue);margin-top:12px}
 
 @media(max-width:440px){
-.links{gap:12px;font-size:14px}
+.links{gap:10px;font-size:14px}
 .links a:first-child{padding:8px 10px}
-.zoom{padding:0 8px;font-size:13px}
+.zoom{padding:0 8px;font-size:14px}
 nav.wrap{padding-inline:0;gap:9px}
 }
 .links a:first-child{padding:8px 14px}
@@ -124,7 +131,7 @@ nav{padding:0 0 10px;gap:10px;font-size:13px}
 .credentials div+div{padding:0;border:none}
 section:not(.hero),footer{padding:50px 0}
 #projects .title{align-items:start;flex-direction:column;gap:12px}
-#filters button{font-size:13px;padding:6px 11px}
+#filters button{font-size:14px;padding:6px 11px}
 footer{gap:16px;font-size:14px}
 }
 @media(prefers-reduced-motion:no-preference){
@@ -151,9 +158,7 @@ article[data-accent] .links a:first-child{background:var(--accent);color:#0d1016
 article[data-accent] .shot:hover{border-color:var(--accent)}
 article[data-accent=ops]{--accent:#7fa6ff}
 article[data-accent=pacing]{--accent:#7ccfe0}
-article[data-accent=pacing] .cap,article[data-accent=stock] .cap{font-family:ui-monospace,"JetBrains Mono",Menlo,monospace;letter-spacing:.06em}
 article[data-accent=wrap]{--accent:#e6dcc6}
-article[data-accent=wrap] h3{font-family:Georgia,"Source Serif 4",serif;letter-spacing:-.02em;font-weight:500}
 article[data-accent=top]{--accent:#9fbbdc;background-image:linear-gradient(color-mix(in srgb,var(--accent) 7%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--accent) 7%,transparent) 1px,transparent 1px);background-size:22px 22px}
 article[data-accent=stock]{--accent:#6fcf8f}
 article[data-accent=audience]{--accent:#b9a2f5}
