@@ -89,3 +89,28 @@ viewer.addEventListener("mouseleave", schedule);
 motion.addEventListener("change", pause);
 document.addEventListener("visibilitychange", schedule);
 schedule();
+
+// Keep screenshot links usable without JavaScript. Add a larger view on demand.
+const detail = get("detail");
+if (typeof detail.showModal === "function") {
+  for (const shot of shots) {
+    const title = shot.closest("article").querySelector("h3").textContent.trim();
+    const zoom = document.createElement("button");
+    zoom.className = "zoom";
+    zoom.textContent = "Enlarge";
+    zoom.setAttribute("aria-label", "Enlarge " + title + " screenshot");
+    zoom.setAttribute("aria-haspopup", "dialog");
+    shot.parentElement.querySelector(".links").append(zoom);
+    zoom.onclick = () => {
+      pause();
+      get("detail-title").textContent = title;
+      get("open-demo").href = shot.href;
+      const image = shot.querySelector("img").cloneNode();
+      image.loading = "eager";
+      get("image-frame").replaceChildren(image);
+      detail.showModal();
+      get("image-frame").scrollLeft = 0;
+    };
+  }
+  detail.onclick = e => { if (e.target === detail) detail.close(); };
+}
