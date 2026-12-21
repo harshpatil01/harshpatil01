@@ -93,3 +93,58 @@ if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: re
   shots.forEach(shot => reveals.observe(shot));
 }
 
+
+// Move the ribbon's control points at different phases. Keep the text and grid fixed.
+function startWave() {
+  const wave = document.querySelector(".wave");
+  const toggle = get("wave-toggle");
+  const motion = matchMedia("(prefers-reduced-motion: reduce)");
+  const paths = [...wave.querySelectorAll("path")];
+  const originals = paths.map(path => path.getAttribute("d"));
+  let visible = true, paused = false, frame, last, phase = 0;
+
+  function draw(now) {
+    if (last !== undefined) phase += (now - last) * 2 * Math.PI / 10500;
+    last = now;
+    const left = 32 * Math.sin(phase);
+    const middle = 25 * Math.sin(phase - 1.8);
+    const right = 34 * Math.sin(phase - 3.6);
+    paths.forEach((path, i) => {
+      const spread = (i - 13) / 13;
+      const twist = spread * 19 * Math.cos(phase);
+      path.setAttribute("d",
+        `M0 ${324 - 6*i + left} C170 ${354 - 11*i + middle - twist} ` +
+        `215 ${68 + 12*i + left + twist} 340 ${112 + 4*i + middle} ` +
+        `S490 ${365 - 11*i + right - twist} 640 ${110 - 3*i + right}`);
+    });
+    frame = requestAnimationFrame(draw);
+  }
+
+  function sync() {
+    cancelAnimationFrame(frame);
+    last = undefined;
+    toggle.hidden = motion.matches;
+    if (motion.matches) {
+      paths.forEach((path, i) => path.setAttribute("d", originals[i]));
+    } else if (visible && !paused && !document.hidden) {
+      frame = requestAnimationFrame(draw);
+    }
+  }
+  toggle.onclick = () => {
+    paused = !paused;
+    toggle.textContent = paused ? "▶" : "Ⅱ";
+    toggle.title = paused ? "Resume wave animation" : "Pause wave animation";
+    toggle.setAttribute("aria-label", toggle.title);
+    sync();
+  };
+  motion.addEventListener("change", sync);
+  document.addEventListener("visibilitychange", sync);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      sync();
+    }).observe(wave);
+  }
+  sync();
+}
+startWave();
