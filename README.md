@@ -6,7 +6,7 @@ I build tools that help operations teams spot delivery gaps, reconcile reports a
 
 At **RTL AdAlliance**, I supported campaign setup and delivery monitoring as a working student in Digital Demand Operations. I used Power Automate, Power Apps and SharePoint to simplify recurring tasks such as campaign naming and request routing.
 
-I completed my **M.Sc. in Supply Chain Management** at SRH University, Hamburg campus, in 2026. My thesis explored AI-driven automation in digital advertising operations.
+I completed my **M.Sc. in Supply Chain Management** at SRH University in 2026. My thesis explored AI-driven automation in digital advertising operations.
 
 ## From campaign brief to invoice
 
@@ -39,7 +39,7 @@ Follow a campaign through three decisions. These personal prototypes use synthet
 
 </details>
 
-The supply chain projects are **SRH Hamburg university projects** rebuilt in 2026 using synthetic data. Original coursework included collaborative work. The three analytics demos are personal extensions with fictional examples, separate from the original Ai Variant studies completed through ExcelR training.
+The supply chain projects are **SRH University projects** rebuilt in 2026 using synthetic data. Original coursework included collaborative work. The three analytics demos are personal extensions with fictional examples, separate from the original Ai Variant studies completed through ExcelR training.
 
 ## Tools I use
 
