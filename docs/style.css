@@ -117,3 +117,32 @@ a,button,.shot img{transition:transform .28s,color .2s}
 #preview img{animation:appear .5s ease-out}
 @keyframes appear{from{opacity:.55}to{opacity:1}}
 }
+/* Hero proof line: one confirmed fact under the tagline */
+.proof{display:flex;gap:10px;align-items:baseline;font-size:15px;color:var(--ink);margin:-6px 0 16px;max-width:46ch}
+.proof::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:#5cc99a;transform:translateY(-2px)}
+/* Screenshot slot keeps its size and a label even before the image loads */
+.shot,#preview{position:relative;aspect-ratio:1184/740;overflow:hidden}
+.shot{aspect-ratio:auto}
+.shot img,#preview img{position:relative;z-index:1}
+.shot::before,#preview::before{content:attr(aria-label);position:absolute;inset:0;display:grid;place-items:center;font-size:13px;color:var(--muted);background:repeating-linear-gradient(135deg,transparent 0 12px,color-mix(in srgb,var(--line) 45%,transparent) 12px 13px)}
+#preview::before{content:"Project preview"}
+/* Each featured card borrows a hint of its app's own look */
+article[data-accent]{--accent:var(--blue);border-top:3px solid var(--accent)}
+article[data-accent] .cap{color:var(--accent)}
+article[data-accent] .links a:first-child{background:var(--accent);color:#0d1016}
+article[data-accent] .shot:hover{border-color:var(--accent)}
+article[data-accent=ops]{--accent:#7fa6ff}
+article[data-accent=pacing]{--accent:#7ccfe0}
+article[data-accent=pacing] .cap,article[data-accent=stock] .cap{font-family:ui-monospace,"JetBrains Mono",Menlo,monospace;letter-spacing:.06em}
+article[data-accent=wrap]{--accent:#e6dcc6}
+article[data-accent=wrap] h3{font-family:Georgia,"Source Serif 4",serif;letter-spacing:-.02em;font-weight:500}
+article[data-accent=top]{--accent:#9fbbdc;background-image:linear-gradient(color-mix(in srgb,var(--accent) 7%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--accent) 7%,transparent) 1px,transparent 1px);background-size:22px 22px}
+article[data-accent=stock]{--accent:#6fcf8f}
+article[data-accent=audience]{--accent:#b9a2f5}
+:root.light article[data-accent=ops]{--accent:#2f5fd0}
+:root.light article[data-accent=pacing]{--accent:#0f7f96}
+:root.light article[data-accent=wrap]{--accent:#2e3f78}
+:root.light article[data-accent=top]{--accent:#3d6290}
+:root.light article[data-accent=stock]{--accent:#1f8a4c}
+:root.light article[data-accent=audience]{--accent:#6a4fc4}
+:root.light article[data-accent] .links a:first-child{color:#fff}
