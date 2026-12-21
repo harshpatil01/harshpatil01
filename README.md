@@ -2,7 +2,7 @@
 
 **[Explore the interactive portfolio ↗](https://harshpatil01.github.io/harshpatil01/)**　 ·　 [LinkedIn](https://www.linkedin.com/in/harshpatil05/)　 ·　 [All 17 projects](https://harshpatil01.github.io/harshpatil01/?view=-2#projects)
 
-I build tools that help operations teams spot delivery gaps, reconcile reports and prioritise requests.
+I build tools for digital operations teams to catch incomplete campaign briefs, spot delivery gaps and reconcile reports before billing.
 
 At **RTL AdAlliance**, I supported campaign setup and delivery monitoring as a working student in Digital Demand Operations. I used Power Automate, Power Apps and SharePoint to simplify recurring tasks such as campaign naming and request routing.
 
@@ -16,7 +16,7 @@ Follow a campaign through three decisions. These personal prototypes use synthet
 | :--- | :--- |
 | [<img src="docs/views/ops.jpg" width="245" alt="Campaign intake queue with a sample brief">](https://campaign-ops-agent.lovable.app) | **01  Booking** · [Campaign Ops Agent ↗](https://campaign-ops-agent.lovable.app)<br>Check a brief for missing instructions, draft a follow-up and prepare placements for approval.<br>[App](https://github.com/harshpatil01/campaign-ops-agent) · [n8n workflow](https://github.com/harshpatil01/campaign-ops-agent-mvp) |
 | [<img src="docs/views/pacing.jpg" width="245" alt="Campaign delivery against plan">](https://campaign-pacing-monitor.lovable.app) | **02  Delivery** · [Campaign Pacing Monitor ↗](https://campaign-pacing-monitor.lovable.app)<br>Spot campaigns falling behind and calculate the daily delivery needed to catch up.<br>[Python](https://github.com/harshpatil01/campaign-pacing-monitor) · [Dashboard](https://github.com/harshpatil01/campaign-pacing-dashboard) |
-| [<img src="docs/views/wrap.jpg" width="245" alt="Client report with delivery totals">](https://campaign-wrap-report.lovable.app) | **03  Billing** · [Campaign Wrap Report ↗](https://campaign-wrap-report.lovable.app)<br>Reconcile ad server, DSP and verification counts before invoicing.<br>[Reports](https://github.com/harshpatil01/campaign-wrap-report) · [Dashboard](https://github.com/harshpatil01/campaign-wrap-report-751521da) |
+| [<img src="docs/views/wrap.jpg" width="245" alt="Client report with delivery totals">](https://campaign-wrap-report.lovable.app) | **03  Billing** · [Campaign Wrap Report ↗](https://campaign-wrap-report.lovable.app)<br>Reconcile ad server, DSP and verification counts before invoicing.<br>[Python reports and sample outputs](https://github.com/harshpatil01/campaign-wrap-report) |
 
 ## Operations and analytics
 
@@ -24,7 +24,7 @@ Follow a campaign through three decisions. These personal prototypes use synthet
 | :--- | :--- |
 | [<img src="docs/views/top.jpg" width="245" alt="Warehouse process simulation">](https://top-company-process-improvement.lovable.app) | **Process design** · [TOP Company ↗](https://top-company-process-improvement.lovable.app)<br>Run the same shift through two warehouse processes and compare where orders wait.<br>[SRH rebuild](https://github.com/harshpatil01/top-company-process-improvement) |
 | [<img src="docs/views/stock.jpg" width="245" alt="Stock levels and replenishment priorities">](https://optimal-inventory-control.lovable.app) | **Inventory** · [Stockroom ↗](https://optimal-inventory-control.lovable.app)<br>Test a supplier delay and see which products need a purchase order first.<br>[SRH rebuild](https://github.com/harshpatil01/optimal-inventory-control) · [Notebook](https://github.com/harshpatil01/optimal-inventory-control-notebook) |
-| [<img src="docs/views/audience.jpg" width="245" alt="Customer segments by purchasing activity">](https://harshpatil01.github.io/Customer_Personality_Analysis/) | **Customers** · [Audience Planner ↗](https://harshpatil01.github.io/Customer_Personality_Analysis/)<br>Find repeat buyers who have gone quiet using recency, frequency and spend.<br>[Study + tool](https://github.com/harshpatil01/Customer_Personality_Analysis) |
+| [<img src="docs/views/audience.jpg" width="245" alt="Audience Planner showing 92 lapsed regulars in a fictional sample">](https://harshpatil01.github.io/Customer_Personality_Analysis/) | **Customers** · [Audience Planner ↗](https://harshpatil01.github.io/Customer_Personality_Analysis/)<br>Compare 60 and 90 days of inactivity to see which repeat buyers qualify for a win-back campaign.<br>[Study + tool](https://github.com/harshpatil01/Customer_Personality_Analysis) |
 
 <details>
 <summary>Explore 11 more demos</summary>
