@@ -22,7 +22,7 @@ Follow a campaign through three decisions. These personal prototypes use synthet
 
 | Preview | Try the demo and explore the code |
 | :--- | :--- |
-| [<img src="docs/views/top.jpg" width="245" alt="Warehouse process simulation">](https://top-company-process-improvement.lovable.app) | **Process design** · [TOP Company ↗](https://top-company-process-improvement.lovable.app)<br>Run the same shift through two warehouse processes and compare where orders wait.<br>[SRH rebuild](https://github.com/harshpatil01/top-company-process-improvement) |
+| [<img src="docs/views/top.jpg" width="245" alt="Order workflow simulation across six departments">](https://top-company-process-improvement.lovable.app) | **Process design** · [TOP Company ↗](https://top-company-process-improvement.lovable.app)<br>Run the same shift through two order workflows across six departments and compare where orders wait.<br>[SRH rebuild](https://github.com/harshpatil01/top-company-process-improvement) |
 | [<img src="docs/views/stock.jpg" width="245" alt="Stock levels and replenishment priorities">](https://optimal-inventory-control.lovable.app) | **Inventory** · [Stockroom ↗](https://optimal-inventory-control.lovable.app)<br>Test a supplier delay and see which products need a purchase order first.<br>[SRH rebuild](https://github.com/harshpatil01/optimal-inventory-control) · [Notebook](https://github.com/harshpatil01/optimal-inventory-control-notebook) |
 | [<img src="docs/views/audience.jpg" width="245" alt="Audience Planner showing 92 lapsed regulars in a fictional sample">](https://harshpatil01.github.io/audience-planner/) | **Customers** · [Audience Planner ↗](https://harshpatil01.github.io/audience-planner/)<br>Compare 60 and 90 days of inactivity to see which repeat buyers qualify for a win-back campaign.<br>[Study + tool](https://github.com/harshpatil01/audience-planner) |
 
@@ -39,7 +39,7 @@ Follow a campaign through three decisions. These personal prototypes use synthet
 
 </details>
 
-The supply chain projects are **SRH University projects** rebuilt in 2026 using synthetic data. Original coursework included collaborative work. The three analytics demos are personal extensions with fictional examples, separate from the original Ai Variant studies completed through ExcelR training.
+The supply chain projects are **SRH University projects** rebuilt in 2026 using synthetic data. Original coursework included collaborative work. The three analytics demos are personal extensions with fictional examples, separate from the original Ai Variant internship projects.
 
 ## Tools I use
 
