@@ -39,7 +39,7 @@ Follow a campaign through three decisions. These personal prototypes use synthet
 
 </details>
 
-The supply chain projects are **SRH University projects** rebuilt in 2026 using synthetic data. Original coursework included collaborative work. The three analytics demos are personal extensions with fictional examples, separate from the original Ai Variant studies completed through ExcelR training.
+The supply chain projects are **SRH University projects** rebuilt in 2026 using synthetic data. Original coursework included collaborative work. The three analytics demos are personal extensions with fictional examples, separate from the original Ai Variant internship projects.
 
 ## Tools I use
 
