@@ -167,3 +167,6 @@ article[data-accent=audience]{--accent:#b9a2f5}
 :root.light article[data-accent] .links a:first-child{color:#fff}
 /* Soft fade at the foot of each screenshot so a cropped table row reads as intentional */
 .shot::after{content:"";position:absolute;inset:auto 0 0;height:7%;z-index:2;pointer-events:none;background:linear-gradient(transparent,color-mix(in srgb,var(--surface) 92%,transparent));border-radius:0 0 10px 10px}
+
+article[data-accent=freight]{--accent:#78dccc}
+:root.light article[data-accent=freight]{--accent:#096a61}

@@ -66,7 +66,7 @@ if (typeof detail.showModal === "function") {
     const zoom = document.createElement("button");
     zoom.className = "zoom";
     zoom.textContent = "Enlarge";
-    zoom.setAttribute("aria-label", "Enlarge " + title + " screenshot");
+    zoom.setAttribute("aria-label", "Enlarge " + title + (title === "FreightScope" ? " route illustration" : " screenshot"));
     zoom.setAttribute("aria-haspopup", "dialog");
     shot.closest("article").querySelector(".links").append(zoom);
     zoom.onclick = () => {

@@ -1,12 +1,22 @@
 [![Harsh Patil · Digital operations, automation and supply chain analytics](docs/header.png)](https://harshpatil01.github.io/harshpatil01/)
 
-**[Explore the interactive portfolio ↗](https://harshpatil01.github.io/harshpatil01/)**　 ·　 [LinkedIn](https://www.linkedin.com/in/harshpatil05/)　 ·　 [All 17 projects](https://harshpatil01.github.io/harshpatil01/?view=-2#projects)
+**[Explore the interactive portfolio ↗](https://harshpatil01.github.io/harshpatil01/)**　 ·　 [LinkedIn](https://www.linkedin.com/in/harshpatil05/)　 ·　 [All 18 projects](https://harshpatil01.github.io/harshpatil01/?view=-2#projects)
 
-I build tools for digital operations teams to catch incomplete campaign briefs, spot delivery gaps and reconcile reports before billing.
+I build tools for campaign operations and explore supply chain decisions through simulations. My projects cover campaign delivery, freight disruption and workflow automation.
 
 At **RTL AdAlliance**, I supported campaign setup and delivery monitoring as a working student in Digital Demand Operations. I used Power Automate, Power Apps and SharePoint to simplify recurring tasks such as campaign naming and request routing.
 
 I completed my **M.Sc. in Supply Chain Management** at SRH University in 2026. My thesis explored AI-driven automation in digital advertising operations.
+
+## FreightScope · Supply chain and logistics
+
+[![FreightScope simulation showing the Shanghai to Munich shipment via Antwerp](docs/views/freightscope.svg)](https://freightscope-logistics.lovable.app/)
+
+**When is a more expensive freight quote the cheaper option?** Try a 48-hour delay at Hamburg. The original rail route costs €3,200 including late fees. Switching to Antwerp costs €1,850 and gets the shipment to Munich four hours early.
+
+[Try the guided demo ↗](https://freightscope-logistics.lovable.app/) · [Code and assumptions](https://github.com/harshpatil01/freightscope) · [Test results](https://github.com/harshpatil01/freightscope/blob/main/docs/QA.md)
+
+Personal, AI-assisted simulation with synthetic data. Python and SQLite generate the dispatch scenarios. JavaScript compares recovery options, and an optional local n8n workflow routes unresolved delays for review.
 
 ## From campaign brief to invoice
 
@@ -24,14 +34,14 @@ Follow a campaign through three decisions. These personal prototypes use synthet
 | :--- | :--- |
 | [<img src="docs/views/top.jpg" width="245" alt="Order workflow simulation across six departments">](https://top-company-process-improvement.lovable.app) | **Process design** · [TOP Company ↗](https://top-company-process-improvement.lovable.app)<br>Run the same shift through two order workflows across six departments and compare where orders wait.<br>[SRH rebuild](https://github.com/harshpatil01/top-company-process-improvement) |
 | [<img src="docs/views/stock.jpg" width="245" alt="Stock levels and replenishment priorities">](https://optimal-inventory-control.lovable.app) | **Inventory** · [Stockroom ↗](https://optimal-inventory-control.lovable.app)<br>Test a supplier delay and see which products need a purchase order first.<br>[SRH rebuild](https://github.com/harshpatil01/optimal-inventory-control) · [Notebook](https://github.com/harshpatil01/optimal-inventory-control-notebook) |
-| [<img src="docs/views/audience.jpg" width="245" alt="Audience Planner showing 92 lapsed regulars in a fictional sample">](https://harshpatil01.github.io/audience-planner/) | **Customers** · [Audience Planner ↗](https://harshpatil01.github.io/audience-planner/)<br>Compare 60 and 90 days of inactivity to see which repeat buyers qualify for a win-back campaign.<br>[Study + tool](https://github.com/harshpatil01/audience-planner) |
+
 
 <details>
-<summary>Explore 11 more demos</summary>
+<summary>Explore 12 more demos</summary>
 
 **Ad operations**　[Creative Desk](https://harshpatil01.github.io/creative-desk/)
 
-**Analytics**　[Review Desk](https://harshpatil01.github.io/Sentiment-Analysis-Project/) · [Forecast Check](https://harshpatil01.github.io/Insurance_Premium_Analysis/)
+**Analytics**　[Audience Planner](https://harshpatil01.github.io/audience-planner/) · [Review Desk](https://harshpatil01.github.io/Sentiment-Analysis-Project/) · [Forecast Check](https://harshpatil01.github.io/Insurance_Premium_Analysis/)
 
 **Productivity**　[Smart ATS](https://smart-ats-resume-keyword-matcher.lovable.app) · [Contact Check](https://harshpatil01.github.io/contact-check/) · [Linefinder](https://harshpatil01.github.io/linefinder/)
 
@@ -39,7 +49,7 @@ Follow a campaign through three decisions. These personal prototypes use synthet
 
 </details>
 
-The supply chain projects are **SRH University projects** rebuilt in 2026 using synthetic data. Original coursework included collaborative work. The three analytics demos are personal extensions with fictional examples, separate from the original Ai Variant internship projects.
+The supply chain projects listed in the expandable section, Stockroom and TOP Company are **SRH University projects** rebuilt in 2026 using synthetic data. Original coursework included collaborative work. The three analytics demos are personal extensions with fictional examples, separate from the original Ai Variant internship projects.
 
 ## Tools I use
 

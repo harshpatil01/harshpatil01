@@ -10,11 +10,11 @@
     <title>Harsh Patil — Digital operations &amp; automation</title>
     <meta
       name="description"
-      content="Explore 17 interactive projects by Harsh Patil covering campaign operations, process improvement, supply chain and data analytics."
+      content="Explore 18 interactive projects by Harsh Patil covering campaign operations, process improvement, supply chain and data analytics."
     />
     <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="style.css?v=rows-22" />
-    <script defer src="filter.js?v=wave-20"></script>
+    <link rel="stylesheet" href="style.css?v=freight-24" />
+    <script defer src="filter.js?v=freight-24"></script>
   </head>
   <body id="home">
 <header>
@@ -69,17 +69,27 @@
 <main class="wrap">
 <section id="projects">
 
-<div class="title"><h2>Selected work</h2><small id="count" role="status">17 projects</small></div>
+<div class="title"><h2>Selected work</h2><small id="count" role="status">18 projects</small></div>
 <div id="filters" hidden role="group" aria-label="Filter projects">
           <button data-key="-1" aria-pressed="true">Featured</button
           ><button data-key="0" aria-pressed="false">Ad operations</button
           ><button data-key="1" aria-pressed="false">Supply chain</button
           ><button data-key="2" aria-pressed="false">Analytics</button
           ><button data-key="3" aria-pressed="false">Productivity</button
-          ><button data-key="-2" aria-pressed="false">All 17</button>
+          ><button data-key="-2" aria-pressed="false">All 18</button>
         </div>
         
-<div class="grid"><article data-accent="ops" data-category="0" data-featured="1">
+<div class="grid"><article id="freightscope" data-accent="freight" data-category="1" data-featured="1">
+  <div class="copy">
+    <div class="cap">Supply chain · Freight planning</div>
+    <h3><a href="https://freightscope-logistics.lovable.app/">FreightScope</a></h3>
+    <p>Hamburg adds 48 hours to a shipment from Shanghai. Compare routes to Munich and see when paying more for freight cuts the total cost.</p>
+    <small>Personal simulation · Synthetic data · Python, SQL, n8n</small>
+    <div class="links"><a aria-label="Open FreightScope demo" href="https://freightscope-logistics.lovable.app/">Live demo ↗</a><a href="https://github.com/harshpatil01/freightscope" aria-label="FreightScope source on GitHub">View code ↗</a></div>
+  </div>
+  <a class="shot" href="https://freightscope-logistics.lovable.app/" aria-label="Open FreightScope demo"><img width="1184" height="740" loading="eager" src="views/freightscope.svg" alt="Simulated Shanghai to Munich route via Antwerp, four hours early and €1,350 cheaper than Hamburg rail"></a>
+</article>
+<article data-accent="ops" data-category="0" data-featured="1">
   <div class="copy">
     <div class="cap">Ad operations · Brief review</div>
   <h3> <a href="https://campaign-ops-agent.lovable.app">Campaign Ops Agent</a> </h3>
@@ -129,7 +139,7 @@
   </div>
   <a class="shot" href="https://optimal-inventory-control.lovable.app" aria-label="Open Stockroom demo"><img class="crop" width="1184" height="740" loading="eager" src="views/stock.jpg?v=15" alt="Stock levels and replenishment priorities"></a>
 </article>
-<article data-accent="audience" data-category="2" data-featured="1">
+<article data-category="2" data-featured="0">
   <div class="copy">
     <div class="cap">Analytics · Segmentation</div>
   <h3> <a href="https://harshpatil01.github.io/audience-planner/">Audience Planner</a> </h3>
@@ -249,7 +259,7 @@
   </div>
   <a class="shot" href="https://harshpatil01.github.io/linefinder/" aria-label="Open Linefinder demo"><img class="crop" width="1184" height="740" loading="lazy" src="views/linefinder.jpg?v=2" alt="Linefinder demo"></a>
 </article></div>
-<button id="more" hidden>Explore 11 more projects ↓</button>
+<button id="more" hidden>Explore 12 more projects ↓</button>
 </section>
 <dialog id="detail" aria-labelledby="detail-title">
   <div class="title"><h3 id="detail-title"></h3><form method="dialog"><button aria-label="Close preview">×</button></form></div>
@@ -272,7 +282,7 @@
             <a href="https://github.com/harshpatil01/campaign-ops-agent-mvp"
               >n8n workflow</a
             >
-            is separate from the public booking demo. Supply chain demos are
+            is separate from the public booking demo. FreightScope is a personal logistics simulation using synthetic shipments. The other supply chain demos are
             2026 rebuilds of SRH coursework, including collaborative projects,
             with synthetic data. Analytics demos are independent extensions of
             internship projects at Ai Variant. They use fictional
