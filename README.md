@@ -8,16 +8,6 @@ At **RTL AdAlliance**, I supported campaign setup and delivery monitoring as a w
 
 I completed my **M.Sc. in Supply Chain Management** at SRH University in 2026. My thesis explored AI-driven automation in digital advertising operations.
 
-## FreightScope · Supply chain and logistics
-
-[![FreightScope simulation showing the Shanghai to Munich shipment via Antwerp](docs/views/freightscope.svg)](https://freightscope-logistics.lovable.app/)
-
-**When is a more expensive freight quote the cheaper option?** Try a 48-hour delay at Hamburg. The original rail route costs €3,200 including late fees. Switching to Antwerp costs €1,850 and gets the shipment to Munich four hours early.
-
-[Try the guided demo ↗](https://freightscope-logistics.lovable.app/) · [Code and assumptions](https://github.com/harshpatil01/freightscope) · [Test results](https://github.com/harshpatil01/freightscope/blob/main/docs/QA.md)
-
-Personal, AI-assisted simulation with synthetic data. Python and SQLite generate the dispatch scenarios. JavaScript compares recovery options, and an optional local n8n workflow routes unresolved delays for review.
-
 ## From campaign brief to invoice
 
 Follow a campaign through three decisions. These personal prototypes use synthetic examples and run independently of employer systems.
@@ -27,6 +17,16 @@ Follow a campaign through three decisions. These personal prototypes use synthet
 | [<img src="docs/views/ops.jpg" width="245" alt="Campaign intake queue with a sample brief">](https://campaign-ops-agent.lovable.app) | **01  Booking** · [Campaign Ops Agent ↗](https://campaign-ops-agent.lovable.app)<br>Check a brief for missing instructions, draft a follow-up and prepare placements for approval.<br>[App](https://github.com/harshpatil01/campaign-ops-agent) · [n8n workflow](https://github.com/harshpatil01/campaign-ops-agent-mvp) |
 | [<img src="docs/views/pacing.jpg" width="245" alt="Campaign delivery against plan">](https://campaign-pacing-monitor.lovable.app) | **02  Delivery** · [Campaign Pacing Monitor ↗](https://campaign-pacing-monitor.lovable.app)<br>Spot campaigns falling behind and calculate the daily delivery needed to catch up.<br>[Python](https://github.com/harshpatil01/campaign-pacing-monitor) · [Dashboard](https://github.com/harshpatil01/campaign-pacing-dashboard) |
 | [<img src="docs/views/wrap.jpg" width="245" alt="Client report with delivery totals">](https://campaign-wrap-report.lovable.app) | **03  Billing** · [Campaign Wrap Report ↗](https://campaign-wrap-report.lovable.app)<br>Reconcile ad server, DSP and verification counts before invoicing.<br>[Python reports and sample outputs](https://github.com/harshpatil01/campaign-wrap-report) |
+
+## FreightScope · Supply chain and logistics
+
+[![FreightScope simulation showing the Shanghai to Munich shipment via Antwerp](docs/views/freightscope.svg)](https://freightscope-logistics.lovable.app/)
+
+**When is a more expensive freight quote the cheaper option?** Try a 48-hour delay at Hamburg. The original rail route costs €3,200 including late fees. Switching to Antwerp costs €1,850 and gets the shipment to Munich four hours early.
+
+[Try the guided demo ↗](https://freightscope-logistics.lovable.app/) · [Code and assumptions](https://github.com/harshpatil01/freightscope) · [Test results](https://github.com/harshpatil01/freightscope/blob/main/docs/QA.md)
+
+Personal, AI-assisted simulation with synthetic data. Python and SQLite generate the dispatch scenarios. JavaScript compares recovery options, and an optional local n8n workflow routes unresolved delays for review.
 
 ## Operations and analytics
 
