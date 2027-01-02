@@ -12,11 +12,11 @@ I completed my **M.Sc. in Supply Chain Management** at SRH University in 2026. M
 
 | Preview | Project |
 | :--- | :--- |
-| [<img src="docs/views/ops.jpg" width="245" alt="Campaign intake queue with a sample brief">](https://campaign-ops-agent.lovable.app) | **Campaign Ops Agent** · Ad Operations & Automation<br>Check a campaign brief for missing instructions and draft a follow-up before booking placements.<br>[Live demo ↗](https://campaign-ops-agent.lovable.app) · [Code](https://github.com/harshpatil01/campaign-ops-agent) |
+| [<img src="docs/views/ops.jpg" width="245" alt="Campaign Desk overview with fictional advertising briefs">](https://campaign-ops-agent.lovable.app) | **Campaign Desk** · Ad Operations & Automation<br>Catch a €1,000 budget gap, resolve a fictional brief and review the booking.<br>[Live demo ↗](https://campaign-ops-agent.lovable.app) · [Code](https://github.com/harshpatil01/campaign-ops-agent) |
 | [<img src="docs/views/freightscope.svg" width="245" alt="Shanghai to Munich route comparison via Antwerp">](https://freightscope-logistics.lovable.app/) | **FreightScope** · Supply Chain & Logistics<br>Compare the cost, arrival time and emissions of waiting at Suez versus sailing around the Cape.<br>[Live demo ↗](https://freightscope-logistics.lovable.app/) · [Code](https://github.com/harshpatil01/freightscope) |
 | [<img src="docs/views/top.jpg" width="245" alt="Order workflow simulation across six departments">](https://top-company-process-improvement.lovable.app) | **TOP Company** · Business Process Improvement<br>Run the same shift through two workflows to see where orders wait across six departments.<br>[Live demo ↗](https://top-company-process-improvement.lovable.app) · [Code](https://github.com/harshpatil01/top-company-process-improvement) |
 
-Campaign Ops Agent and FreightScope are personal prototypes. TOP Company is a 2026 rebuild of an SRH University project. All three use synthetic data.
+Campaign Desk and FreightScope are personal prototypes. TOP Company is a 2026 rebuild of an SRH University project. All three use synthetic data.
 
 <details>
 <summary>Explore 15 more projects</summary>
