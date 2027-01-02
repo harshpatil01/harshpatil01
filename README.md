@@ -33,12 +33,4 @@ The six supply chain demos above are 2026 rebuilds of SRH University coursework 
 
 </details>
 
-## Tools I use
-
-| Workflow automation | Analysis and reporting | Process modelling and coursework |
-| --- | --- | --- |
-| Power Automate, Power Apps, SharePoint | Excel, Power BI, Python, SQL, Tableau | BPMN, Camunda, SAP S/4HANA |
-
-B.E. Electronics & Telecommunication Engineering · St. Francis Institute of Technology, Mumbai · [Embedded systems training](https://github.com/harshpatil01/Emertxe-Assignments)
-
 I used AI assistance to build and test portfolio demos. Each repository explains the project context and approach.
